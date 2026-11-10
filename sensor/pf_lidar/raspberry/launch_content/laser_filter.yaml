@@ -11,3 +11,9 @@
         min_x: -0.25
         min_y: -0.25
         min_z: -0.5
+    filter2:
+      name: angle
+      type: laser_filters/LaserScanAngularBoundsFilter
+      params:
+        lower_angle: -2.721
+        upper_angle: 2.721
