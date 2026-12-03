@@ -1,8 +1,8 @@
 services:
     rplidar:
-        image: eduartrobotik/sensor:1.0.0
-        container_name: eduart-sensor-rpliadr-1.0.0
-        user: root
+        image: eduartrobotik/sensor:1.3.0
+        container_name: eduart-sensor-rplidar-1.3.0
+        user: user
         restart: always
         privileged: true
         ipc: host
