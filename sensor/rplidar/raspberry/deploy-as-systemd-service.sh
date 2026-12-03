@@ -29,6 +29,12 @@ systemctl start $systemd_service_file
 systemctl enable $systemd_service_file
 echo "Systemd service was installed and enabled, so it will start automatically at boot up."
 
+# Installing udev rules for RPLidar
+echo "Installing udev rules for RPLidar"
+cp ./99-rplidar.rules /etc/udev/rules.d/
+udevadm control --reload-rules
+udevadm trigger
+
 # Printing info text.
 echo "With following commands you can control the Raspberry systemd service:"
 echo "starting:           sudo systemctl start $systemd_service_file"
